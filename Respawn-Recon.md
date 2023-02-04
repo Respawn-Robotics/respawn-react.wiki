@@ -1,4 +1,3 @@
-# Respawn Recon
 [Live Website](www.respawnrobotics.com/recon)
 ## Major Features
 - Intuitive and visually appealing scouting form
