@@ -1,4 +1,4 @@
-[Live Website](www.respawnrobotics.com/recon)
+[Live Website](https://www.respawnrobotics.com/recon)
 ## Major Features
 - Intuitive and visually appealing scouting form
     - Record robots starting positions and autonomous paths
