@@ -24,5 +24,4 @@ Watch our tutorial videos to help you get set up on using Respawn Recon to scout
 - [Account and Team setup](link)
 - [How to scout](link)
 
-## Latest Release: Respawn Recon v0.1 | 2/4/2023
-- Beta Release
+## Latest Release: Respawn Recon v1.1 | 2/11/2023
