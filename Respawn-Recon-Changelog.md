@@ -1,3 +1,6 @@
+## v1.3
+- Can now edit individual scout entries
+
 ## v1.2
 - Can switch between regionals to switch between databases
 
